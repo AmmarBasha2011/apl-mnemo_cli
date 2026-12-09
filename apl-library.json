@@ -1,20 +1,20 @@
 {
-  "name": "mnemo_cli",
-  "package": "mnemo-cli",
-  "version": "1.0.0",
-  "title": "مكتبة mnemo_cli — مكتبة mnemo_cli للغة APL للغة APL",
-  "description": "مكتبة mnemo_cli للغة APL. كلمات عربية للغة APL تلف حزمة mnemo_cli.",
-  "entry": "mnemo_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mnemo-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mnemo_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mnemo_cli"
+ "name": "mnemo_cli",
+ "package": "mnemo-cli",
+ "version": "1.0.0",
+ "title": "مكتبة mnemo_cli للغة APL",
+ "description": "مكتبة mnemo_cli للغة APL. كلمات عربية للغة APL تلف حزمة mnemo_cli.",
+ "entry": "mnemo_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mnemo-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mnemo_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mnemo_cli"
 }
